@@ -1,0 +1,158 @@
+%-------------------------------------------------------------------------------
+% COMMAND
+%-------------------------------------------------------------------------------
+
+%COLORS
+\input{colors}
+
+\colorlet{ColorCV}{accentRedEnergy}
+
+%%Commande Séparateur
+\newcommand{\sep}{\;$\cdot$\;}
+
+%%Commande |
+\newcommand{\pipe}{$|$}
+
+%%Commande Section CV
+\newcommand{\cvsection}[1]
+{
+    \vspace{2mm}
+    \noindent
+    {\fontsize{16pt}{1em}\selectfont\textcolor{ColorCV}{\textbf{#1}}}
+    \vspace{1mm}
+  
+    \hrule height 0.9pt
+    \vspace{2.5mm}
+}
+
+% Commande Ecole
+\newcommand{\school}[4]
+{
+    \noindent
+    \textbf{#1}\\
+    \textit{#2}\\
+    #3\\
+    #4
+    \par
+    \vspace{2mm}
+}
+
+%Commande Compétences
+\newcommand{\skill}[1]
+{
+    \textbf{\textit{Compétences :}} #1
+}
+
+\newcommand{\HardSkills}[1]
+{
+    \noindent
+    \textbf{Hard Skills :} #1
+    \par
+    \vspace{2mm}
+}
+
+\newcommand{\SoftSkills}[1]
+{
+    \noindent
+    \textbf{Soft Skills :} #1
+    \par
+    \vspace{2mm}
+}
+
+
+
+%Commande GitHub
+\newcommand{\GitHub}[1]
+{
+    \textcolor{ColorCV}{\href{#1}{\textbf{GitHub}}}
+}
+
+%Commande LinkedIn
+\newcommand{\LinkedIn}[1]
+{
+    \textcolor{ColorCV}{\href{#1}{\textbf{LinkedIn}}}
+}
+
+
+%Commande HEADER CV
+\newcommand{\headercv}[8]
+{
+    \begin{center}
+    {\fontsize{40}{44}\selectfont\textcolor{ColorCV}{\textbf{#1 #2}}}\\
+    {\large{#3}}\\
+    #4\\
+    {\small
+        #5
+        \pipe{} 
+        #6 
+        \pipe{}
+        \GitHub{#7} 
+        \pipe{} 
+        \LinkedIn{#8}
+    }
+    \end{center}
+}
+%Commande Langue
+\newcommand{\langue}[2]
+{
+    \noindent
+    \textbf{#1 :} #2
+    \par
+    \vspace{1mm}
+}
+
+%Environemment Paragrahe Simple
+\newenvironment{resume}
+{
+    \vspace{2.5mm}
+}
+{
+    \par
+    \vspace{2mm}
+}
+
+%Environemment Paragrahe de sous section
+\newenvironment{resumesoussection}
+{
+    \noindent
+}
+{
+    \par
+    \vspace{2mm}
+}
+
+%Environemment de sous section Projet
+\newenvironment{project}[4]
+{
+    \needspace{5\baselineskip}  % Vérifie qu'il reste 5 lignes, sinon saut de page
+    \noindent
+    \textbf{#1}\\
+    \textit{#2}\\
+    #3\\
+    \begin{resumesoussection}
+}
+{
+    \end{resumesoussection}
+    \par
+    \vspace{2mm}
+}
+
+%Environemment de sous section Travail
+\newenvironment{job}[5]
+{
+    \needspace{5\baselineskip}  % Vérifie qu'il reste 5 lignes, sinon saut de page
+    \noindent
+    \textbf{#1}\\
+    \textit{#2}
+    \textit{#3}\\
+    #4\\
+    #5\\
+    \begin{resumesoussection}
+}
+{
+    \end{resumesoussection}
+    \par
+    \vspace{2mm}
+}
+
+
