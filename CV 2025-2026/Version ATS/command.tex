@@ -73,9 +73,14 @@
     \textcolor{ColorCV}{\href{#1}{\textbf{LinkedIn}}}
 }
 
+%Commande Portfolio
+\newcommand{\Portfolio}[1]
+{
+    \textcolor{ColorCV}{\href{#1}{\textbf{Portfolio}}}
+}
 
 %Commande HEADER CV
-\newcommand{\headercv}[8]
+\newcommand{\headercv}[9]
 {
     \begin{center}
     {\fontsize{40}{44}\selectfont\textcolor{ColorCV}{\textbf{#1 #2}}}\\
@@ -89,6 +94,8 @@
         \GitHub{#7} 
         \pipe{} 
         \LinkedIn{#8}
+        \pipe{}
+        \Portfolio{#9}
     }
     \end{center}
 }
@@ -104,7 +111,7 @@
 %Environemment Paragrahe Simple
 \newenvironment{resume}
 {
-    \vspace{2.5mm}
+    \vspace{1.5mm}
 }
 {
     \par
